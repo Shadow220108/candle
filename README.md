@@ -31,9 +31,9 @@ Candle is a 3D printed, wireless, battery-powered lamp which can change colors a
 
 ## Design 
 It comes with a lot of space at the bottom to fit all your electronics, plus an extra battery! 
-<img width="1291" height="692" alt="image" src="https://github.com/Shadow220108/candle/blob/master/Assets/analysis.png?raw=true" />
+<img alt="image" src="https://github.com/Shadow220108/candle/blob/master/Assets/analysis.png?raw=true" />
 ### Wiring
-<img width="1291" height="692" alt="image" src="https://github.com/Shadow220108/candle/blob/master/Assets/wiring.png?raw=true" />
+<img alt="image" src="https://github.com/Shadow220108/candle/blob/master/Assets/wiring.png?raw=true" />
 
 
 ---
